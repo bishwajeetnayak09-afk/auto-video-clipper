@@ -1,0 +1,4 @@
+customtkinter
+pillow
+numpy
+rapidocr-onnxruntime
